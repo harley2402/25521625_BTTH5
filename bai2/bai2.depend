@@ -1,0 +1,49 @@
+# depslib dependency file v1.0
+1780398333 source:d:\c++\baitap\oop\btth5\bai2\src\cdate.cpp
+	"cDate.h"
+	<iostream>
+
+1780225518 d:\c++\baitap\oop\btth5\bai2\include\cdate.h
+
+1780398333 source:d:\c++\baitap\oop\btth5\bai2\src\cgiaodich.cpp
+	"cGiaoDich.h"
+	<iostream>
+	<string>
+	<iomanip>
+
+1780327657 d:\c++\baitap\oop\btth5\bai2\include\cgiaodich.h
+	"cDate.h"
+	<string>
+	<iostream>
+
+1780398333 source:d:\c++\baitap\oop\btth5\bai2\src\cgiaodichcanho.cpp
+	"cGiaoDichCanHo.h"
+
+1780311506 d:\c++\baitap\oop\btth5\bai2\include\cgiaodichcanho.h
+	"cGiaoDich.h"
+	<string>
+	<iostream>
+
+1780398333 source:d:\c++\baitap\oop\btth5\bai2\src\cgiaodichdat.cpp
+	"cGiaoDichDat.h"
+
+1780311422 d:\c++\baitap\oop\btth5\bai2\include\cgiaodichdat.h
+	"cGiaoDich.h"
+
+1780398333 source:d:\c++\baitap\oop\btth5\bai2\src\cgiaodichnhapho.cpp
+	"cGiaoDichNhaPho.h"
+
+1780311506 d:\c++\baitap\oop\btth5\bai2\include\cgiaodichnhapho.h
+	"cGiaoDich.h"
+	<string>
+	<iostream>
+
+1780398333 source:d:\c++\baitap\oop\btth5\bai2\main.cpp
+	<iostream>
+	<vector>
+	<iomanip>
+	"cGiaoDich.h"
+	"cGiaoDichDat.h"
+	"cGiaoDichCanHo.h"
+	"cGiaoDichNhaPho.h"
+

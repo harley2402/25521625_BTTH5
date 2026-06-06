@@ -1,0 +1,38 @@
+# depslib dependency file v1.0
+1780153754 source:d:\c++\baitap\oop\btth5\bai1\src\cnhanvien.cpp
+	"cNhanVien.h"
+	"cDate.h"
+	<iostream>
+	<string>
+
+1780153754 d:\c++\baitap\oop\btth5\bai1\include\cnhanvien.h
+	<cDate.h>
+	<string>
+
+1780153754 d:\c++\baitap\oop\btth5\bai1\include\cdate.h
+
+1780153754 source:d:\c++\baitap\oop\btth5\bai1\src\cdate.cpp
+	"cDate.h"
+	<iostream>
+
+1780042596 source:d:\c++\baitap\oop\btth5\bai1\src\cnhanviensanxuat.cpp
+	"cNhanVienSanXuat.h"
+	<iostream>
+
+1780039292 d:\c++\baitap\oop\btth5\bai1\include\cnhanviensanxuat.h
+	"cNhanVien.h"
+
+1780042596 source:d:\c++\baitap\oop\btth5\bai1\src\cnhanvienvanphong.cpp
+	"cNhanVienVanPhong.h"
+	<iostream>
+
+1780144003 d:\c++\baitap\oop\btth5\bai1\include\cnhanvienvanphong.h
+	"cNhanVien.h"
+
+1780160042 source:d:\c++\baitap\oop\btth5\bai1\main.cpp
+	<iostream>
+	<vector>
+	"cNhanVien.h"
+	"cNhanVienSanXuat.h"
+	"cNhanVienVanPhong.h"
+

@@ -1,0 +1,31 @@
+# depslib dependency file v1.0
+1780406863 source:d:\c++\baitap\oop\btth5\bai3\main.cpp
+	<iostream>
+	<vector>
+	<cUIT.h>
+	<cCaoDang.h>
+	<cDaiHoc.h>
+
+1780406849 d:\c++\baitap\oop\btth5\bai3\include\cuit.h
+	<string>
+
+1780405343 d:\c++\baitap\oop\btth5\bai3\include\ccaodang.h
+	"cUIT.h"
+
+1780405343 d:\c++\baitap\oop\btth5\bai3\include\cdaihoc.h
+	"cUIT.h"
+	<string>
+
+1780408993 source:d:\c++\baitap\oop\btth5\bai3\src\cdaihoc.cpp
+	"cDaiHoc.h"
+	<iostream>
+
+1780408993 source:d:\c++\baitap\oop\btth5\bai3\src\cuit.cpp
+	"cUIT.h"
+	<iostream>
+	<string>
+
+1780408993 source:d:\c++\baitap\oop\btth5\bai3\src\ccaodang.cpp
+	"cCaoDang.h"
+	<iostream>
+

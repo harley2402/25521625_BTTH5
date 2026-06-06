@@ -1,0 +1,30 @@
+# depslib dependency file v1.0
+1780490343 source:d:\c++\baitap\oop\btth5\bai4\main.cpp
+	<iostream>
+	<vector>
+	"cCTy.h"
+	"cLTV.h"
+	"cKCV.h"
+
+1780462048 d:\c++\baitap\oop\btth5\bai4\include\ccty.h
+	<string>
+
+1780462048 d:\c++\baitap\oop\btth5\bai4\include\cltv.h
+	"cCTy.h"
+
+1780462048 d:\c++\baitap\oop\btth5\bai4\include\ckcv.h
+	"cCTy.h"
+
+1780490343 source:d:\c++\baitap\oop\btth5\bai4\src\ccty.cpp
+	"cCTy.h"
+	<string>
+	<iostream>
+
+1780462048 source:d:\c++\baitap\oop\btth5\bai4\src\cltv.cpp
+	"cLTV.h"
+	<iostream>
+
+1780490352 source:d:\c++\baitap\oop\btth5\bai4\src\ckcv.cpp
+	"cKCV.h"
+	<iostream>
+

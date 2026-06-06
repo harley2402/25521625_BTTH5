@@ -1,0 +1,38 @@
+# depslib dependency file v1.0
+1780570441 source:d:\c++\baitap\oop\btth5\bai5\main.cpp
+	<iostream>
+	<fstream>
+	<vector>
+	"cKhachHang.h"
+	"cKhachHangA.h"
+	"cKhachHangB.h"
+	"cKhachHangC.h"
+
+1780570441 d:\c++\baitap\oop\btth5\bai5\include\ckhachhang.h
+	<iostream>
+	<fstream>
+	<string>
+	<iomanip>
+
+1780570441 d:\c++\baitap\oop\btth5\bai5\include\ckhachhanga.h
+	"cKhachHang.h"
+
+1780570441 d:\c++\baitap\oop\btth5\bai5\include\ckhachhangb.h
+	"cKhachHang.h"
+	<algorithm>
+
+1780570441 d:\c++\baitap\oop\btth5\bai5\include\ckhachhangc.h
+	"cKhachHang.h"
+
+1780570441 source:d:\c++\baitap\oop\btth5\bai5\src\ckhachhang.cpp
+	"cKhachHang.h"
+
+1780570441 source:d:\c++\baitap\oop\btth5\bai5\src\ckhachhanga.cpp
+	"cKhachHangA.h"
+
+1780570441 source:d:\c++\baitap\oop\btth5\bai5\src\ckhachhangb.cpp
+	"cKhachHangB.h"
+
+1780570441 source:d:\c++\baitap\oop\btth5\bai5\src\ckhachhangc.cpp
+	"cKhachHangC.h"
+
